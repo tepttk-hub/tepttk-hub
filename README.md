@@ -64,8 +64,11 @@ Simulador de vida procedural para desktop que percorre diferentes eras históric
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=tepttk-hub&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats de Peterson Lucas" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tepttk-hub&layout=compact&langs_count=7&theme=tokyonight" alt="Linguagens mais usadas" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tepttk-hub&theme=tokyonight" alt="GitHub Stats de Peterson Lucas" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tepttk-hub&theme=tokyonight" alt="Linguagens por repositório" />
+</p>
+<p align="left">
+  <img height="165em" src="https://streak-stats.demolab.com/?user=tepttk-hub&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
